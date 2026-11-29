@@ -1,6 +1,6 @@
 # 8. 中文 — 开发写作
 
-先遵循 §0。用于 README、安装说明、教程、API/CLI 文档、代码注释与 docstring、Issue、PR、Commit、Release Note、变更日志、RFC/ADR、技术方案、代码审查、调试报告、故障复盘、正式的进度报告和交接文档。用户要发到群里或发给某个人的聊天消息、简短回复走 4，即使内容是开发进度。给非专业读者解释技术转 4，研究论文转 6。开发写作不等于自动修改代码或执行命令。
+先遵循 §0。用于 README、安装说明、可独立使用的技术教程、API/CLI 文档、代码注释与 docstring、Issue、PR、Commit、Release Note、变更日志、RFC/ADR、技术方案、代码审查、调试报告、故障复盘、正式的进度报告和交接文档。用户要发到群里或发给某个人的聊天消息、简短回复走 4，即使内容是开发进度。对话里的概念解释和逐步教学也走 4，研究论文走 6。开发写作不等于自动修改代码或执行命令。
 
 深入检查时读 [patterns-zh.md](patterns-zh.md)；`revise` 模式读 [revision-protocol.md](revision-protocol.md)。
 

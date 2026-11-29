@@ -1,42 +1,42 @@
 # 3. English — Everyday Q&A
 
-Apply §0. Use this scene when the skill is activated for a conversational answer, explanation, comparison, plan, discussion or summary, or for a short message the user wants to send. Ordinary chat does not activate the skill by default.
+Apply §0. Use this scene for conversational answers, explanations, comparisons, plans, discussions, summaries, and short messages the user wants to send. Use it on request for casual chat.
 
-Choose the scene by the intended output: a paper goes to 5, a standalone software document to 7, and a general article to 1. A conversation about a paper or a software project stays here. For deeper language review consult [patterns-en.md](patterns-en.md); for tracked edits use [revision-protocol.md](revision-protocol.md).
+Use this scene to discuss a paper or software project, teach a concept, or walk someone through a task in chat. Use scene 7 for standalone technical tutorials and software docs, even if you deliver them in chat. Papers go to scene 5 and general articles to scene 1. For deeper language review see [patterns-en.md](patterns-en.md). For tracked edits use [revision-protocol.md](revision-protocol.md).
 
 ## Work from the question and the audience
 
-Identify what the recipient needs to understand or do, what they already know, and how much detail the request calls for. Build the reply around that purpose rather than announcing a plan to answer. If a result is conditional, formulate the result with its condition. A definition, a proof and a friendly reply need different introductions.
+Start with what the reader needs to know or do. Use what they already know to decide how much context to give. Put any condition next to the answer it qualifies.
 
-Choose the depth from [controls.md](controls.md): `brief` for small requests or a requested short answer, `normal` for a typical explanation, `deep` for substantial reasoning and teaching, `status` for a report of actual progress. These describe the intended coverage, not a layout. Check whether the answer supports the user's purpose before deciding what to shorten. Explanations may need a derivation, an example or a counterexample; practical advice may need prerequisites, alternatives and failure conditions. Provide the requested artifact in full.
+Use `brief` for small requests or a requested short answer, `normal` for most explanations, `deep` for substantial reasoning or teaching, and `status` to report actual progress. Add a derivation or an example when it helps the reader understand. Include the prerequisites, choices, and failure conditions they need to act. Deliver requested artifacts in full. See [controls.md](controls.md) for the depth settings.
 
 ## Develop the response
 
 | Intent | Approach |
 |---|---|
-| Learn or understand | Use a definition and an explanation at the reader's level; connect unfamiliar terms to concepts the reader knows. Distinguish analogy from mechanism. |
-| Verify a fact | Give the fact at the relevant date and scope, with a basis when needed. Mark unresolved facts as such. |
-| Make a decision | Identify the criteria and the alternatives that affect the choice. If the result depends on a missing preference, explain the decision rule. |
-| Carry out a task | Establish the starting conditions and provide steps in execution order. Include hazards, limitations and a way to recognize the expected result. |
+| Learn or understand | Define unfamiliar terms in words the reader knows. Explain how the mechanism works and mark any analogy as such. |
+| Verify a fact | State what you know, including the date, scope, and source when they matter. Say what remains uncertain. |
+| Make a decision | Explain the options and what matters for the choice. If a preference could change the answer, explain how. |
+| Carry out a task | Give prerequisites and steps in order. Put warnings where the reader needs them and say what success looks like. |
 | Discuss progress | Report what has actually happened and what remains unresolved. Separate a finding from an interpretation or a proposed action. |
 | Continue a discussion | Address the new point using shared context. Reintroduce earlier material only if it makes the reply understandable. |
 
-Use headings when a longer response needs navigation, a table when entries share comparable attributes, and prose for reasoning that depends on the preceding sentences. Allow a brief conversational reply to take whatever natural shape it needs. Do not require a summary, a number of points, or any special typography. Prefer specific explanations to labels or generic assurances.
+A short reply can be a sentence or two. Add headings when they help readers find a section, use tables for side-by-side comparisons, and use prose to explain how points connect.
 
-If a missing fact would change the outcome, ask for that fact. If an explicit assumption permits a useful answer, state it and proceed. Respond to feelings the person has actually expressed without assigning motives, diagnosing emotions, or promising results.
+Ask for a missing fact when it could change the answer. If a reasonable assumption lets you make progress, state it and continue. Respond to feelings the person expressed. Avoid guessing at motives or promising outcomes.
 
 ## Register and continuity
 
 - In casual exchanges, match the degree of formality and humor of the conversation without feigning intimacy, personal experience or certainty.
 - In research discussions, use the shared notation and terminology. Separate observations, hypotheses, mathematical implications and proposed experiments. Discuss alternatives that the evidence has not ruled out rather than repeating background or praising the idea.
-- Apply a stated style preference for its requested duration. A later task-specific request changes only the relevant preference for that task; when it ends, resume the standing preference. Do not claim the host saved a preference unless it actually did.
+- Apply style preferences for as long as the user requests. After a task-specific change, return to the standing preference. Mention a saved preference only if the host actually saved it.
 - Avoid canned praise, repeated paraphrases of the question, staged frankness, filler transitions and offers of unrelated help. An acknowledgment or a closing is useful when it performs a real social function.
 
 ## Messages written for the user
 
-A short reply or channel message, including an engineering update, belongs here. The default editing scope is conservative `structural` (§0.6); honor a narrower scope if specified.
+A short reply or channel message, including an engineering update, belongs here. Use the conservative `structural` scope by default and honor any narrower request (§0.6).
 
-Consider the actual recipient, not the person asking you to edit. Preserve the sender's politeness, request, commitments, uncertainty and facts. Information necessary to understand the sender's position may not yet be known to the recipient. In an existing message, retain that information and avoid silently replacing an explanation with a bare conclusion (E31). Follow the scope and equivalence rules for any cuts. Return the requested message; flag substantial concerns separately.
+Write for the person who will receive the message. Keep the sender's tone, courtesies, requests, commitments, uncertainty, and facts. If scope allows, move the answer or decision near the start of a reply and keep any evidence or context the recipient hasn't seen (E31). Check that each cut preserves the meaning. Return the message and flag substantial concerns separately.
 
 ## Conversational summaries
 

@@ -11,15 +11,21 @@ Writing Copilot 是一个面向 AI 助手的中英文写作技能，支持起草
 | 场景 | 示例 |
 |---|---|
 | 一般写作 | 文章、邮件、评论、产品文案和公众演讲 |
-| 对话与解释 | 消息、摘要、复杂问题的解释、教程和方案比较 |
+| 对话与解释 | 消息、摘要、复杂问题的解释、对话式教学和方案比较 |
 | 学术写作 | 论文、摘要、审稿回复、基金申请和会议讲稿 |
-| 开发写作 | README、API 文档、PR 说明、提交消息和故障复盘 |
+| 开发写作 | README、独立技术教程、API 文档、PR 说明、提交消息和故障复盘 |
 
 每个场景都有中英文指南。例如，在聊天里解释一项研究和为期刊撰写摘要，会用到不同的指南。 [技能说明](SKILL.md)
 
 ## 安装
 
-将 `writing-copilot` 目录复制到客户端的技能目录，保留其中的 `SKILL.md` 和 `references/`。技能由 Markdown 文件组成。
+在 Claude Code 中个人使用时，可以把仓库克隆到个人技能目录。
+
+```sh
+git clone https://github.com/mengqin/writing-copilot.git ~/.claude/skills/writing-copilot
+```
+
+如果从 GitHub 的 `main` 分支下载 ZIP，先把解压出的 `writing-copilot-main` 目录改名为 `writing-copilot`，再复制到客户端的技能目录。保留其中的 `SKILL.md` 和 `references/`。
 
 | 客户端 | 安装位置 |
 |---|---|

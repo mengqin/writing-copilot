@@ -1,15 +1,18 @@
 ---
 name: writing-copilot
 description: >-
-  Draft, edit, humanize, review, revise, summarize and translate English or
-  Chinese prose. Use for general, academic and developer writing, substantial
+  Draft, edit, polish, humanize, review, revise, summarize and translate English or
+  Chinese prose. Use for general writing, academic writing (papers, abstracts,
+  responses to reviewers, grant proposals), developer writing (README, API docs,
+  PR descriptions, commit messages, code comments, issue replies), substantial
   explanations, tutorials and comparisons, or an explicit style request.
-  中英文起草、润色、去 AI 味、审稿、逐条修订、摘要、翻译和译文润色，适用于一般、
-  学术与开发写作，以及复杂推导、教程和方案比较。Use on request for casual
-  chat or simple Q&A. Does not determine authorship or bypass AI-use disclosure.
+  中英文起草、润色、去 AI 味、审稿、逐条修订、摘要、翻译和译文润色。适用于文章、邮件、
+  论文、摘要、审稿回复、基金申请、README、PR 说明、提交消息和技术文档，以及复杂推导、
+  教程和方案比较。Use on request for casual chat or simple Q&A.
+  Does not determine authorship or bypass AI-use disclosure.
 license: MIT
 metadata:
-  version: "0.0.1"
+  version: "0.0.2"
   author: "Jianqiao Huang"
   languages: "en, zh"
   architecture: "common principles + 8 scenes + on-demand references"
@@ -39,6 +42,7 @@ metadata:
 | 8 | 中文 — 开发写作 | [8-zh-developer.md](references/8-zh-developer.md) |
 
 - 对话式解释、比较、总结和群消息走 3/4，讨论论文或开发进度也一样。论文、审稿回复和科研申请走 5/6。README、PR、commit、issue 回复和正式工程报告走 7/8。其他独立文稿走 1/2。
+- 对话式教学走 3/4，例如「带我一步步配置这个工具」。可独立使用的技术教程走 7/8，例如「给新同事写一份安装指南」，即使成稿直接贴在聊天里。
 - 学术会议报告、答辩等面向同行的科研讲稿走 5/6。面向公众的口播、演讲走 1/2。
 - 润色沿用原语言，翻译按目标语言。多交付物和并列双语版本分别路由，例如中文解释走 4，英文论文摘要走 5。夹杂引语或术语不另路由。简繁体、地区表达和英美拼写跟随原文或目标规范。
 

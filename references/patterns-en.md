@@ -49,7 +49,7 @@ Class letters group patterns by staging (A), rhythm (B), inflation (C), formatti
 | E28 D | Opening line that only repeats the heading | Cut within scope | Definitions, real summaries |
 | E29 E | Talking about the document: "In this section we'll...", "As we'll see", "was added to replace" | Write about the subject | Changelogs, PRs, migration notes, real status |
 | E30 E | Performative emphasis: "I promise", "This is genuinely hard", "This matters because" with no reason | Give the reason or cut | Real assurances, contracts, safety warnings |
-| E31 F | Background repeated for a recipient who already knows it | Establish what this recipient knows; avoid unnecessary repetition in a new reply. In editing, do not remove independent facts without scope and evidence checks | Unshared evidence, complete standalone documents |
+| E31 F | A buried decision or background the recipient already knows | Lead with the decision or answer when writing a reply. When editing one, move it up if scope allows. Check what the recipient knows before cutting anything | Unshared evidence, independent facts, complete standalone documents |
 | E32 A | Negative listing: "Not a X. Not a Y. A Z." | Lead with Z | Denials that correct a belief or set a boundary |
 | E33 B | False agency: "the decision emerged", "the data tells us" | Name the known actor | Systems that really act; unknown actors stay unknown |
 | E34 F | Narrator at a distance: "Nobody designed this", "People tend to..." | Give the action or viewpoint | Neutral reference prose; no invented first person |
@@ -63,9 +63,14 @@ Protected terms are contextual: robust statistics, gated architectures, signific
 
 Each "after" uses only facts in its "before".
 
-**E1, cut vs keep**
+**E1, rhetorical lead-ins**
+
+Here, the editing scope allows sentence deletion, and the author confirms that the first sentence serves only as a rhetorical lead-in.
+
 > Before: The update is not just a patch. It fixes the login timeout on Android 14.
 > After: The update fixes the login timeout on Android 14.
+
+Keep “not just a patch” if it conveys the author's judgment about the nature, scope, or importance of the release, or if its role is unclear.
 
 Keep: "The outage came from the DNS change, not the database migration." Both halves carry information.
 
@@ -76,7 +81,14 @@ Keep: "The outage came from the DNS change, not the database migration." Both ha
 If "just" might instead be conversational emphasis, keep the original or flag the ambiguity. Keep "about" in either case.
 
 **E17, portability**
-If the author calls a release a pivotal moment, check whether that is an intended evaluation. In faithful editing, retain a substantive evaluation or ask the author; do not treat generic phrasing alone as permission to delete it.
+
+The closing phrase is boilerplate reused for unrelated releases. The feature and version carry the information.
+
+> Before · The library added dark mode in version 3.2, marking a pivotal moment in its evolution.
+>
+> After · The library added dark mode in version 3.2.
+
+Keep a substantive evaluation and its strength. For example, “The maintainers called version 3.2 a turning point because it was the first release to let users choose a display theme.” If the role of “pivotal moment” is unclear, keep it or ask the author.
 
 **E21, wrong fix**
 > Before: Experts say the new filter blocks most spam.
@@ -85,4 +97,4 @@ If the author calls a release a pivotal moment, check whether that is an intende
 
 **E31, a user's review reply**
 > Before: Great point! Basically, here's the thing: this endpoint's p99 is 12s and the upstream SLA allows 25s, so 30s gives headroom. I'd keep 30s.
-> After: I'd keep 30s: this endpoint's p99 is 12s and the upstream SLA allows 25s, so 30s leaves headroom.
+> After: I'd keep 30s for headroom. This endpoint's p99 is 12s, and the upstream SLA allows 25s.

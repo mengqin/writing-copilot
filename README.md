@@ -11,15 +11,21 @@ We built it by combining guidance from several English and Chinese writing skill
 | Context | Examples |
 |---|---|
 | Everyday writing | Articles, emails, reviews, product copy, and public talks |
-| Conversation and explanation | Messages, summaries, detailed explanations, tutorials, and comparisons |
+| Conversation and explanation | Messages, summaries, detailed explanations, guided walkthroughs in chat, and comparisons |
 | Academic writing | Papers, abstracts, responses to reviewers, grant proposals, and conference talks |
-| Developer writing | READMEs, API docs, pull requests, commit messages, and incident reports |
+| Developer writing | READMEs, standalone technical tutorials, API docs, pull requests, commit messages, and incident reports |
 
 Each context has guidance in both languages. An explanation of a study in chat and an abstract for a journal, for example, use different guides. [Skill instructions](SKILL.md)
 
 ## Install
 
-Copy the `writing-copilot` folder into your client's skill directory. Keep `SKILL.md` and `references/` together. The skill itself consists of Markdown files.
+For a personal Claude Code installation, clone the repository into your skills directory.
+
+```sh
+git clone https://github.com/mengqin/writing-copilot.git ~/.claude/skills/writing-copilot
+```
+
+If you downloaded the ZIP from GitHub's `main` branch, rename the extracted `writing-copilot-main` folder to `writing-copilot`. Copy the folder into your client's skill directory and keep `SKILL.md` and `references/` together.
 
 | Client | Where to put the folder |
 |---|---|

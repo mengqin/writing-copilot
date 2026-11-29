@@ -1,10 +1,10 @@
 # 7. English — Developer writing
 
-Apply §0 first. Use this scene for README and setup guides, API/CLI reference, tutorials, code comments and docstrings, issues, pull requests, commit messages, changelogs, RFCs/ADRs, debugging explanations, code review, test reports, release notes, handoffs and postmortems.
+Apply §0 first. Use this scene for README and setup guides, standalone technical tutorials, API/CLI reference, code comments and docstrings, issues, pull requests, commit messages, changelogs, RFCs/ADRs, debugging explanations, code review, test reports, release notes, handoffs and postmortems.
 
 A short chat message or reply the user will send to a channel or a person goes to scene 3, even when it reports development status.
 
-A general audience's conceptual question goes to 3; a research manuscript goes to 5. Never apply prose-editing rules to executable code.
+A conceptual question or step-by-step teaching in conversation goes to 3. A research manuscript goes to 5. Never apply prose-editing rules to executable code.
 
 For deep review, read [patterns-en.md](patterns-en.md). In `revise` mode, read [revision-protocol.md](revision-protocol.md).
 
