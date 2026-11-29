@@ -65,18 +65,21 @@ Each "after" uses only facts in its "before".
 
 **E1, rhetorical lead-ins**
 
-Here, the editing scope allows sentence deletion, and the author confirms that the first sentence serves only as a rhetorical lead-in.
+The changelog uses the same opener for unrelated routine fixes. The second sentence gives the actual change, and the opening adds no detail about this release. Here the scope allows sentence deletion.
 
-> Before: The update is not just a patch. It fixes the login timeout on Android 14.
-> After: The update fixes the login timeout on Android 14.
+> Before · The update is not just a patch. It fixes the login timeout on Android 14.
+>
+> After · The update fixes the login timeout on Android 14.
 
 Keep “not just a patch” if it conveys the author's judgment about the nature, scope, or importance of the release, or if its role is unclear.
 
-Keep: "The outage came from the DNS change, not the database migration." Both halves carry information.
+Keep · "The outage came from the DNS change, not the database migration." Both halves carry information.
 
 **E15, keep the adverbs that mean something**
-> Before: We just need to restart the worker, which takes about two minutes.
-> After (if context confirms restarting is the only required action): We only need to restart the worker, which takes about two minutes.
+
+> Before · We just need to restart the worker, which takes about two minutes.
+>
+> After (if context confirms restarting is the only required action) · We only need to restart the worker, which takes about two minutes.
 
 If "just" might instead be conversational emphasis, keep the original or flag the ambiguity. Keep "about" in either case.
 
@@ -91,10 +94,15 @@ The closing phrase is boilerplate reused for unrelated releases. The feature and
 Keep a substantive evaluation and its strength. For example, “The maintainers called version 3.2 a turning point because it was the first release to let users choose a display theme.” If the role of “pivotal moment” is unclear, keep it or ask the author.
 
 **E21, wrong fix**
-> Before: Experts say the new filter blocks most spam.
-> Wrong: The new filter blocks most spam. (The attribution is gone.)
-> Right: keep the sentence; note outside the text that the experts are unnamed.
+
+> Before · Experts say the new filter blocks most spam.
+>
+> Wrong · The new filter blocks most spam. (The attribution is gone.)
+>
+> Right · Keep the sentence and note outside the text that the experts are unnamed.
 
 **E31, a user's review reply**
-> Before: Great point! Basically, here's the thing: this endpoint's p99 is 12s and the upstream SLA allows 25s, so 30s gives headroom. I'd keep 30s.
-> After: I'd keep 30s for headroom. This endpoint's p99 is 12s, and the upstream SLA allows 25s.
+
+> Before · Great point! Basically, here's the thing: this endpoint's p99 is 12s and the upstream SLA allows 25s, so 30s gives headroom. I'd keep 30s.
+>
+> After · I'd keep 30s for headroom. This endpoint's p99 is 12s, and the upstream SLA allows 25s.
