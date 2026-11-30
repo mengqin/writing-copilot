@@ -6,7 +6,7 @@ Diagnostic index for scenes 1, 3, 5 and 7. It is not a ban list, an authorship t
 
 Check substance first: unsupported additions, lost meaning, irrelevant staging. A single word, an em dash or a three-item list is not a reason to edit; clusters only prompt a closer look. Six tests, used when they help:
 
-- **Portability**: if a sentence would fit after almost any fact, it may be padding. Real evaluation, courtesy or a needed transition can be generic and still matter.
+- **Portability**: if a sentence would fit after almost any fact, it may be padding. If it also says nothing about a specific fact, plan or result in this text, it is packaging (§0.2): delete it within scope rather than rewording it. Real evaluation, courtesy or a needed transition can be generic and still matter.
 - **Independent information**: before deleting, find the same proposition elsewhere in the kept text, or confirm it is pure packaging, or have authorization.
 - **Document structure**: check whether the headings accurately describe their sections and whether visual emphasis reflects real distinctions.
 - **Two-way equivalence**: map old word to new, then new back to old. Check modality, evaluation dimension, object, scope and state.
@@ -38,7 +38,7 @@ Class letters group patterns by staging (A), rhythm (B), inflation (C), formatti
 | E17 C | Inflated significance: plays a key role, marks a new era, sets the stage, reflects a broader trend, "the future looks bright", "despite challenges, continues to thrive" | Portability test; cut pure ceremony | Author evaluation, documented consequences, novelty and its scope |
 | E18 C | Vague association (associated with, linked to, tied to) when the source states the exact relation | Use the stated relation | Association when only association is known, including in statistics |
 | E19 C | Participial tails: "..., highlighting / underscoring / fostering / ensuring / reflecting / showcasing..." | Cut packaging without a distinct claim | Supported consequences, purpose, agency |
-| E20 C | Marketing and hype: seamless, effortless, powerful, robust (figurative), best-in-class, cutting-edge, stunning, groundbreaking, game-changing | Remove pure promotion in neutral prose or with `tone=plain` | Claims, ranks, guarantees, and author judgments including their strength |
+| E20 C | Marketing and hype: seamless, effortless, powerful, robust (figurative), best-in-class, cutting-edge, stunning, groundbreaking, game-changing | Remove pure promotion in neutral prose or with `tone=plain`. In docs, adjectives and intensifiers praising your own product are promotion, not protected judgments; cut them rather than swapping in other praise | Claims, ranks, guarantees, and author judgments in their original words (§0.6) |
 | E21 C | Borrowed authority: experts argue, studies show, widely regarded, industry reports | Keep the attribution; flag the missing source | Named, traceable sources |
 | E22 C | Elaborate copulas: serves as, stands as, functions as, constitutes, boasts, features | Use is, has, uses when equivalent | Distinct roles; "may have" never becomes "has" |
 | E23 D | Bold labels on every item; "**Label:** restates label" | Remove bold; turn empty labels into prose | Navigation, required templates, meaningful warnings |
@@ -91,7 +91,7 @@ The closing phrase is boilerplate reused for unrelated releases. The feature and
 >
 > After · The library added dark mode in version 3.2.
 
-Keep a substantive evaluation and its strength. For example, “The maintainers called version 3.2 a turning point because it was the first release to let users choose a display theme.” If the role of “pivotal moment” is unclear, keep it or ask the author.
+Keep a substantive evaluation in its original words. For example, “The maintainers called version 3.2 a turning point because it was the first release to let users choose a display theme.” If the role of “pivotal moment” is unclear, keep it or ask the author.
 
 **E21, wrong fix**
 

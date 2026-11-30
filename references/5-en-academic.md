@@ -64,7 +64,7 @@ Use each at its level of support in drafting or authorized calibration. In defau
 
 ## Expression checks
 
-Apply the table within the editing scope and evidence mode. In default `bounded` editing, suggest sentence splits, deletions, merges or moves outside the draft. In `preserve` mode, any change to a claim, including deletion of a real trend or evaluation, stays a suggestion.
+Apply the table within the editing scope and evidence mode. In default `bounded` editing, suggest sentence splits, deletions, merges or moves outside the draft. The one exception is a sentence that is entirely packaging (§0.2): delete it and list it after the text. A generic outlook on the field ("This opens exciting new directions for future research") that names no result, condition or consequence from this manuscript is packaging; a sentence stating what the reported results make possible is a claim. In `preserve` mode, any change to a claim, including deletion of a real trend or evaluation, stays a suggestion.
 
 | Signal | Treatment and example |
 |---|---|

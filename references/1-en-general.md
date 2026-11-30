@@ -9,6 +9,7 @@ For deep review, read [patterns-en.md](patterns-en.md). In `revise` mode, read [
 ## Defaults
 
 - `standard + faithful`. A plain register only when asked (`tone=plain`).
+- Keep the author's evaluation words verbatim (§0.6): a judgment of quality, importance or success keeps its original word even when a synonym of equal strength exists ("outstanding" does not become "excellent"). Remove the setup around it if scope allows; suggest any rewording after the text.
 - Short edits use conservative `structural`. Preserve the outline and paragraph order when the user asks to keep the structure. If the sentence boundaries are fixed, edit within them.
 - Keep the author's US/UK spelling and house style. A new draft may build a structure; an edit must not invent a new argument.
 - Deliver the clean text. Source gaps and material deletion notices go after it, as needed.
@@ -41,6 +42,8 @@ For deep review, read [patterns-en.md](patterns-en.md). In `revise` mode, read [
 - Cut staged reversals ("not just X, but Y") when X is only a setup. Keep a contrast that corrects a real misconception.
 - Cut rhetorical questions that only delay the answer, and fake disagreements built for tension.
 - Cut a closing slogan or restated thesis that adds nothing. A short sentence that says something new stays.
+- Opening and closing packaging (§0.2): announcements, state-of-the-world openers ("In an increasingly connected world, ..."), slogans and generic outlooks ("Exciting times lie ahead", "The possibilities are endless"). If the line would fit any article on the topic and judges nothing specific in this one, it is not something the author is saying, and "keep what I'm saying" does not protect it. Delete it; restating it in plainer words keeps the packaging. If a plan or a specific judgment is tangled in, keep that part and drop the wrapper.
+- A reworded staged contrast is still staged: "more than A; it's B" and "A, sure, but also B" do the same job as "not just A, but B". State B.
 - Cut filler bullets, repeated intros, forced triads, synonym series, vague "from A to Z" ranges. Keep every distinct item.
 - Reduce decorative punctuation and formatting: piled em dashes, bold labels, emoji, banner titles, rules between sections. Em dashes, semicolons and contractions are fine when the voice or style guide uses them.
 - Omit nonfunctional chat residue in new drafts; in edits, remove it only within the authorized scope (§0.6). Keep real correspondence etiquette and required disclosures.
