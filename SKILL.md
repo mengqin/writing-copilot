@@ -12,7 +12,7 @@ description: >-
   Does not determine authorship or bypass AI-use disclosure.
 license: MIT
 metadata:
-  version: "0.0.3"
+  version: "0.0.4"
   author: "Jianqiao Huang"
   languages: "en, zh"
   architecture: "common principles + 8 scenes + on-demand references"
