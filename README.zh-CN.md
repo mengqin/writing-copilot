@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+[![skills.sh 安装次数](https://skills.sh/b/mengqin/writing-copilot)](https://skills.sh/mengqin/writing-copilot)
+
 Writing Copilot 是一个面向 AI 助手的中英文写作技能，支持起草、润色、审稿、摘要和翻译。它可以减少套话、重复和模板化表达，同时保留作者的原意、语气和判断的确定程度。
 
 这份技能融合了多个中英文写作与去 AI 味技能的做法。我们加入了自己的场景路由，让助手按交付物和目标语言选择指南。我们也合并了重复规则，把详细的检查项和示例放进按需读取的参考文件。
@@ -18,6 +20,18 @@ Writing Copilot 是一个面向 AI 助手的中英文写作技能，支持起草
 每个场景都有中英文指南。例如，在聊天里解释一项研究和为期刊撰写摘要，会用到不同的指南。 [技能说明](SKILL.md)
 
 ## 安装
+
+### 通过 skills.sh 安装
+
+在项目目录运行以下命令。
+
+```sh
+npx skills add https://github.com/mengqin/writing-copilot --skill writing-copilot
+```
+
+加上 `-g` 可安装到用户级技能目录，在多个项目中使用。 [Writing Copilot 的 skills.sh 页面](https://skills.sh/mengqin/writing-copilot/writing-copilot)
+
+### 手动安装
 
 在 Claude Code 中个人使用时，可以把仓库克隆到个人技能目录。
 

@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md)
 
+[![skills.sh](https://img.shields.io/badge/skills.sh-install-black)](https://github.com/mengqin/writing-copilot#install)
+
 Writing Copilot is an Agent Skill for drafting, editing, reviewing, summarizing, and translating in English and Chinese. It helps remove formulaic language and unnecessary repetition while preserving the author's meaning, voice, and degree of certainty.
 
 We built it by combining guidance from several English and Chinese writing skills. We added our own scene routing so the agent can select guidance by deliverable and target language. We also consolidated overlapping rules and moved detailed checks and examples into references that the agent reads as needed.
@@ -18,6 +20,18 @@ We built it by combining guidance from several English and Chinese writing skill
 Each context has guidance in both languages. An explanation of a study in chat and an abstract for a journal, for example, use different guides. [Skill instructions](SKILL.md)
 
 ## Install
+
+### Via skills.sh
+
+Run this from your project directory.
+
+```sh
+npx skills add https://github.com/mengqin/writing-copilot --skill writing-copilot
+```
+
+Add `-g` to install for your user account across projects. [Writing Copilot on skills.sh](https://skills.sh/mengqin/writing-copilot/writing-copilot)
+
+### Manual installation
 
 For a personal Claude Code installation, clone the repository into your skills directory.
 
